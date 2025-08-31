@@ -5,7 +5,7 @@ SAC offers a long list of Components and Widgets on [their documentation page](h
 
 | ID | Type | Description |
 |---|---|---|
-| OriginalPage | PageBook | Only Page in Story |
+| [OriginalPage](OriginalPage) | PageBook | Only Page in Story |
 | tabHeader | Tab Strip | Tab across top of story |
 | tableComparison | Table | Main table in Story |
 | Panel_Blue | Panel | Blue area on left of story |
